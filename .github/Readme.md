@@ -71,7 +71,7 @@ Bash
 
 Bash
 
-3)pip install -r requirements.txt
+3)uv pip install -r requirements.txt
 
 # loading data and building database
 # NOTE: This step may take some time as it involves downloading data and building the vector database.
