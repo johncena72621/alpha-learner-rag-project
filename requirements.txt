@@ -1,0 +1,17 @@
+streamlit
+pandas
+xgboost
+scikit-learn
+yfinance
+pandas-ta
+backtesting
+joblib
+torch
+transformers
+sentence-transformers
+chromadb
+websockets
+tqdm
+overrides
+setuptools
+uv

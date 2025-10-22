@@ -1,23 +1,19 @@
-# Python virtual environment
+# Virtual Environment
 venv/
-.venv/
 
 # Python cache files
 __pycache__/
 *.pyc
 
-# IDE and editor folders
+# Generated data and models
+data/featured_data/
+data/market_data/
+models/
+vector_db/
+
+# Output files from backtesting
+*.html
+
+# IDE and OS specific files
 .vscode/
-.idea/
-
-# OS-specific files
 .DS_Store
-Thumbs.db
-
-# Data files - uncomment the line below if your data folder contains
-# large CSVs or other raw data that shouldn't be in the repo.
-# data/
-
-# Local secrets and environment variables
-.env
-*.env
